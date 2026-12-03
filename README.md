@@ -26,12 +26,30 @@ We study and implement the corner detector from:
 - Repeatability under rotation and brightness change
 - Comparison with `cv2.cornerHarris` (used for comparison only)
 
+## Notebook sections and responsibilities
+
+| Section | Content | Responsible |
+|---------|---------|-------------|
+| 0–2 | Setup, test images, Sobel gradients | Eren Şimşek |
+| 3–4 | Structure tensor (Gaussian window), eigenvalues, corner response R, effect of k and σ | Mert Oğuz Mirzaoğlu |
+| 5–6 | Thresholding and non-maximum suppression, full detector; reproducing Figures 4–6 of the paper (Moravec vs. Harris, eigenvalue plot, corner/edge map) | Muhammet Şimşek |
+| 7–8 | Experiments on our own photos (threshold, k, σ); corner matching between two views with NCC | Ahmetcan Karabulut |
+| 9–10 | Repeatability under rotation and brightness change; comparison with `cv2.cornerHarris` | Yunus Emre Erdoğan |
+| 11 | Conclusion, final report, integration | Eren Şimşek |
+
+## Library rule
+
+The detector is written with NumPy; `cv2.filter2D` is only used as a general convolution.
+`cv2.cornerHarris` is called only in Section 10 to compare results. `cv2.warpAffine`, `cv2.warpPerspective`
+and `cv2.resize` are only used to create test images (rotated / warped views, smaller photos), not inside the detector.
+
 ## Repository layout
 
 ```
 harris_corner_detector.ipynb   main notebook
-data/                          test images
-results/                       saved figures
+data/                          test images (shapes.png is ours; camera.png and checkerboard.png are
+                               scikit-image sample data; scene_a.jpg / scene_b.jpg are our own photos)
+results/                       figures saved by the notebook
 slides/                        presentation (PDF)
 report/                        final report (PDF)
 exercises/                     weekly course exercise scripts
@@ -48,7 +66,8 @@ pip install -r requirements.txt
 jupyter notebook harris_corner_detector.ipynb
 ```
 
-Run all cells from top to bottom.
+Run all cells from top to bottom (*Kernel → Restart & Run All*). The whole notebook takes a few seconds.
+If `data/scene_a.jpg` and `data/scene_b.jpg` are missing, Sections 7–8 fall back to a synthetic second view of `camera.png`.
 
 ## AI usage
 

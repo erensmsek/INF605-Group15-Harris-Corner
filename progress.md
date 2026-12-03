@@ -1,6 +1,6 @@
 # INF605 – Grup 15: Harris Köşe Dedektörü — İlerleme Durumu
 
-_Son güncelleme: 23 Kasım 2026_
+_Son güncelleme: 3 Aralık 2026_
 
 ## Proje
 
@@ -16,7 +16,7 @@ Adımlar:
 
 - Ana dosya: `harris_corner_detector.ipynb`
 
-**Genel durum:** yaklaşık %20–25 tamamlandı (notebook'un 0–2. bölümleri).
+**Genel durum:** notebook'un 0–2. bölümleri repoda; 13. hafta sunumu hazır (`slides/`). 3–11. bölümler aşağıdaki sırayla, her üye kendi hesabından yükleyecek.
 
 ---
 
@@ -50,32 +50,35 @@ Adımlar:
 - [x] $I_x^2$, $I_y^2$, $I_xI_y$ görselleştirmesi
 - [x] 10. hafta ilerleme raporu figürü: `results/week10_gradients_shapes.png`
 
+### 13. hafta sunumu
+- [x] 17 slaytlık sunum (PDF): `slides/INF605_Group15_Harris_Presentation.pdf`
+- [x] Konuşmacı dağılımı: her üye kendi kod bölümünü anlatıyor (~95 sn/kişi), son slaytta AI beyanı
+
 ---
 
-## ⏳ Yapılacaklar
+## ⏳ Yapılacaklar (14. hafta: final ve demo)
 
-### Notebook bölümleri (başlıkları var, içleri boş)
-- [ ] **3. Yapı tensörü:** $I_x^2$, $I_y^2$ ve $I_xI_y$'yi Gauss penceresiyle (σ) toplamak
-- [ ] **4. Köşe cevabı R:** $\det(M) - k\cdot\text{trace}(M)^2$; R>0 köşe, R<0 kenar, R≈0 düz bölge olarak yorumlamak
-- [ ] **5. Eşikleme ve non-maximum suppression:** köşe noktalarını seçip görüntü üzerinde çizmek
-- [ ] **6. Makaleden bir sonucu tekrar üretmek**
-- [ ] **7. Kendi görüntülerimizle deneyler:** k, σ ve eşik değerinin etkisi
-- [ ] **8. İki görüntü arasında köşe eşleştirme**
-- [ ] **9. Tekrarlanabilirlik:** döndürme ve parlaklık değişimi altında
-- [ ] **10. `cv2.cornerHarris` ile karşılaştırma**
-- [ ] **11. Sonuç**
+### Notebook bölümleri ve sorumlular (yükleme sırası)
 
-### Veri
-- [ ] Kendi fotoğraf çiftlerimiz: aynı sahnenin iki farklı açıdan çekimi (7. ve 8. bölüm için)
+| Sıra | Bölüm | Sorumlu | Durum |
+|------|-------|---------|-------|
+| 1 | 3. Yapı tensörü, 4. Köşe cevabı R | Mert | [ ] |
+| 2 | 5. Eşikleme + NMS, 6. Makaleden sonuçlar (Moravec–Harris, Şekil 4–6) | Muhammet | [ ] |
+| 3 | 7. Kendi fotoğraflarımızla deneyler, 8. İki görüntü arası eşleştirme (+ `data/scene_a.jpg`, `scene_b.jpg`) | Ahmetcan | [ ] |
+| 4 | 9. Tekrarlanabilirlik, 10. `cv2.cornerHarris` karşılaştırması | Yunus | [ ] |
+| 5 | 11. Sonuç, final raporu (`report/`), son kontrol | Eren | [ ] |
+
+Her üye yüklemeden önce `git pull` yapar, notebook'u **Restart & Run All** ile hatasız çalıştırır, sonra commit + push eder.
+Bir önceki kişi "yükledim" demeden sıradaki kişi yüklemez (notebook dosyası çakışmasın diye).
 
 ### Teslim edilecekler
-- [ ] Sunum (PDF): `slides/`
-- [ ] Final raporu (PDF): `report/`, yapay zekâ kullanım beyanı dahil
-- [ ] Sonuç figürlerinin `results/` klasörüne kaydedilmesi
-- [ ] Notebook'un baştan sona sorunsuz çalıştığının kontrolü
+- [ ] Final raporu (PDF): `report/`, yöntem, sonuçlar, kim ne yaptı, ayrıntılı yapay zekâ beyanı, ilk sayfada repo linki
+- [ ] Sonuç figürleri `results/` klasöründe
+- [ ] Notebook'un baştan sona hatasız çalıştığının son kontrolü
+- [ ] Classroom'a teslim (14. hafta dersinden önce) ve canlı demo
 
 ---
 
 ## Sıradaki adım
 
-3., 4. ve 5. bölümler, yani Harris dedektörünün çekirdeği. Ardından kendi fotoğraflarımızın çekilmesi.
+Mert 3–4. bölümleri yükler; ardından sırayla Muhammet, Ahmetcan, Yunus ve Eren.
