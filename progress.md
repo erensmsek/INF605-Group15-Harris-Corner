@@ -62,9 +62,9 @@ Adımlar:
 
 | Sıra | Bölüm | Sorumlu | Durum |
 |------|-------|---------|-------|
-| 1 | 3. Yapı tensörü, 4. Köşe cevabı R | Mert | [ ] |
-| 2 | 5. Eşikleme + NMS, 6. Makaleden sonuçlar (Moravec–Harris, Şekil 4–6) | Muhammet | [ ] |
-| 3 | 7. Kendi fotoğraflarımızla deneyler, 8. İki görüntü arası eşleştirme (+ `data/scene_a.jpg`, `scene_b.jpg`) | Ahmetcan | [ ] |
+| 1 | 3. Yapı tensörü, 4. Köşe cevabı R | Mert | [x] |
+| 2 | 5. Eşikleme + NMS, 6. Makaleden sonuçlar (Moravec–Harris, Şekil 4–6) | Muhammet | [x] |
+| 3 | 7. Kendi fotoğraflarımızla deneyler, 8. İki görüntü arası eşleştirme (+ `data/scene_a.jpg`, `scene_b.jpg`) | Ahmetcan | [x] |
 | 4 | 9. Tekrarlanabilirlik, 10. `cv2.cornerHarris` karşılaştırması | Yunus | [ ] |
 | 5 | 11. Sonuç, final raporu (`report/`), son kontrol | Eren | [ ] |
 
