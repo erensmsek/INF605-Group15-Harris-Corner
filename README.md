@@ -4,7 +4,7 @@ Final project for INF605 Fundamentals of Image Processing.
 We study and implement the corner detector from:
 
 > C. Harris and M. Stephens, "A combined corner and edge detector," in *Proc. 4th Alvey Vision Conference*, Manchester, U.K., 1988, pp. 147–151, doi: 10.5244/C.2.23.
-> [Paper (PDF)](https://bmva-archive.org.uk/bmvc/1988/avc-88-023.pdf)
+> [Paper (PDF)](https://bmva-archive.org.uk/bmvc/1988/avc-88-023.pdf) · local copy: [`paper/`](paper/Harris_Stephens_1988_A_Combined_Corner_and_Edge_Detector.pdf) (BMVA archive scan; source of the quotes and figures in our slides)
 
 ## Team
 
@@ -50,6 +50,7 @@ harris_corner_detector.ipynb   main notebook
 data/                          test images (shapes.png is ours; camera.png and checkerboard.png are
                                scikit-image sample data; scene_a.jpg / scene_b.jpg are our own photos)
 results/                       figures saved by the notebook
+paper/                         the paper (PDF, copy from the BMVA archive)
 slides/                        presentation (PDF)
 report/                        final report (PDF)
 exercises/                     weekly course exercise scripts
