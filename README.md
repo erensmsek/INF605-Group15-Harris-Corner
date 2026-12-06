@@ -51,7 +51,9 @@ data/                          test images (shapes.png is ours; camera.png and c
                                scikit-image sample data; scene_a.jpg / scene_b.jpg are our own photos)
 results/                       figures saved by the notebook
 paper/                         the paper (PDF, copy from the BMVA archive)
-slides/                        presentation (PDF)
+slides/                        Week 13 paper presentation (PDF + PPTX with speaker notes),
+                               Week 14 code presentation and demo (PDF + PPTX)
+slides/rehberler_tr/           speaking guides for the team (Turkish): who presents what, quotes, Q&A prep
 report/                        final report (PDF)
 exercises/                     weekly course exercise scripts
 progress.md                    progress tracking (done / to do)

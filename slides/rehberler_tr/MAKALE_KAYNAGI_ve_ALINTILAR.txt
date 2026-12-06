@@ -1,0 +1,48 @@
+MAKALENİN KAYNAĞI
+=================
+Dosya   : Harris_Stephens_1988_A_Combined_Corner_and_Edge_Detector.pdf
+Künye   : C. Harris, M. Stephens, "A Combined Corner and Edge Detector",
+          Proc. 4th Alvey Vision Conference (AVC 1988), Manchester, s. 147-151.
+          doi:10.5244/C.2.23
+Nereden : https://bmva-archive.org.uk/bmvc/1988/avc-88-023.pdf
+          (British Machine Vision Association arşivi). Hocanın "Papers" sekmesindeki
+          15. satırda verilen bağlantı budur (bkz. ödev-bilgi-materyalleri/research papers.png).
+          Ekran görüntüsünde makalenin kendisi yok, yalnızca adı ve bu bağlantı var;
+          PDF 3 Aralık 2026'da bu bağlantıdan indirildi.
+Not     : Arşivin 2008'de yaptığı taranmış kopya (ABBYY FineReader OCR). Metin katmanında
+          OCR hataları olabilir; alıntılar sayfa görüntüsüne bakılarak seçildi.
+SHA-256 : bcb99d041482940429b81fe7fa832670dc94099fb4eb8f9dad481b9b62842b0b
+
+SLAYTLARDAKİ ALINTILAR (her slaydın altında turuncu çizgili "FROM THE PAPER" satırı)
+===================================================================================
+Slayt  Sayfa    Alıntı → Türkçesi
+2      147      "a combined corner and edge detector based on the local auto-correlation function"
+                → yerel otokorelasyon fonksiyonuna dayanan birleşik köşe ve kenar dedektörü
+3      147      "the image features must be discrete, and not form a continuum like texture"
+                → öznitelikler ayrık olmalı, doku gibi sürekli bir yapı oluşturmamalı
+4      148      "a small change in edge strength … causes a large change in the edge topology"
+                → kenar gücündeki küçük bir değişim kenar topolojisini büyük ölçüde değiştirir
+5      149      "where the first gradients are approximated by X = I ⊗ (−1, 0, 1) ≈ ∂I/∂x"
+                → birinci türevler X = I ⊗ (−1,0,1) ile yaklaşık hesaplanır
+6      149      "look for local maxima in min{E} above some threshold value"
+                → (Moravec) eşiğin üstündeki min{E} yerel maksimumlarını arar
+7      149      "all possible small shifts can be covered by performing an analytic expansion …"
+                → analitik (Taylor) açılımla tüm küçük kaydırmalar kapsanabilir
+8      149–150  "α and β will be proportional to the principal curvatures of the local auto-correlation function"
+                → α ve β, otokorelasyon fonksiyonunun asal eğrilikleriyle orantılıdır
+9      150      "R is positive in the corner region, negative in the edge regions …"
+                → R köşe bölgesinde pozitif, kenar bölgelerinde negatiftir
+10     151      "selected as a nominated corner pixel if its response is an 8-way local maximum"
+                → yanıtı 8 yönde yerel maksimum ise köşe adayı seçilir
+11     149      "The Moravec operator suffers from a number of problems"
+                → Moravec operatörünün birkaç sorunu vardır
+12     151      "many of the corners in the bush are unconnected to edges …"
+                → çalılıktaki köşelerin çoğu kenarlara bağlı değildir
+13     150      "… form a rotationally invariant description of M"
+                → (iz ve determinant) M'nin dönmeden bağımsız bir tanımını verir
+15     147      "it is shown to perform with good consistency on natural imagery"
+                → doğal görüntülerde tutarlı çalıştığı gösterilmiştir
+
+Slayt 1, 14, 16, 17'de alıntı yok (kapak, kendi kodumuzun yapısı, sonuç, kaynaklar).
+Her alıntı konuşmacı notlarında da yazılı. Sunarken: "makalenin şu sayfasında şöyle diyor"
+diyerek alıntıyı okuyup ardından slayttaki açıklamaya geçebilirsiniz.
