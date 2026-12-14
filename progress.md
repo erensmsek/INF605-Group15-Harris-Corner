@@ -65,20 +65,20 @@ Adımlar:
 | 1 | 3. Yapı tensörü, 4. Köşe cevabı R | Mert | [x] |
 | 2 | 5. Eşikleme + NMS, 6. Makaleden sonuçlar (Moravec–Harris, Şekil 4–6) | Muhammet | [x] |
 | 3 | 7. Kendi fotoğraflarımızla deneyler, 8. İki görüntü arası eşleştirme (+ `data/scene_a.jpg`, `scene_b.jpg`) | Ahmetcan | [x] |
-| 4 | 9. Tekrarlanabilirlik, 10. `cv2.cornerHarris` karşılaştırması | Yunus | [ ] |
-| 5 | 11. Sonuç, final raporu (`report/`), son kontrol | Eren | [ ] |
+| 4 | 9. Tekrarlanabilirlik, 10. `cv2.cornerHarris` karşılaştırması | Yunus | [x] |
+| 5 | 11. Sonuç, final raporu (`report/`), son kontrol | Eren | 11. bölüm [x], rapor [ ] |
 
 Her üye yüklemeden önce `git pull` yapar, notebook'u **Restart & Run All** ile hatasız çalıştırır, sonra commit + push eder.
 Bir önceki kişi "yükledim" demeden sıradaki kişi yüklemez (notebook dosyası çakışmasın diye).
 
 ### Teslim edilecekler
 - [ ] Final raporu (PDF): `report/`, yöntem, sonuçlar, kim ne yaptı, ayrıntılı yapay zekâ beyanı, ilk sayfada repo linki
-- [ ] Sonuç figürleri `results/` klasöründe
-- [ ] Notebook'un baştan sona hatasız çalıştığının son kontrolü
+- [x] Sonuç figürleri `results/` klasöründe
+- [x] Notebook'un baştan sona hatasız çalıştığının son kontrolü (14 Aralık: 0 hata)
 - [ ] Classroom'a teslim (14. hafta dersinden önce) ve canlı demo
 
 ---
 
 ## Sıradaki adım
 
-Mert 3–4. bölümleri yükler; ardından sırayla Muhammet, Ahmetcan, Yunus ve Eren.
+Tüm bölümler yüklendi. Kalan: final raporu (`report/`) ve Classroom teslimi, ardından 14. hafta canlı demo.
