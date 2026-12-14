@@ -66,13 +66,13 @@ Adımlar:
 | 2 | 5. Eşikleme + NMS, 6. Makaleden sonuçlar (Moravec–Harris, Şekil 4–6) | Muhammet | [x] |
 | 3 | 7. Kendi fotoğraflarımızla deneyler, 8. İki görüntü arası eşleştirme (+ `data/scene_a.jpg`, `scene_b.jpg`) | Ahmetcan | [x] |
 | 4 | 9. Tekrarlanabilirlik, 10. `cv2.cornerHarris` karşılaştırması | Yunus | [x] |
-| 5 | 11. Sonuç, final raporu (`report/`), son kontrol | Eren | 11. bölüm [x], rapor [ ] |
+| 5 | 11. Sonuç, final raporu (`report/`), son kontrol | Eren | [x] |
 
 Her üye yüklemeden önce `git pull` yapar, notebook'u **Restart & Run All** ile hatasız çalıştırır, sonra commit + push eder.
 Bir önceki kişi "yükledim" demeden sıradaki kişi yüklemez (notebook dosyası çakışmasın diye).
 
 ### Teslim edilecekler
-- [ ] Final raporu (PDF): `report/`, yöntem, sonuçlar, kim ne yaptı, ayrıntılı yapay zekâ beyanı, ilk sayfada repo linki
+- [x] Final raporu (PDF): `report/INF605_Group15_Final_Report.pdf`, yöntem, sonuçlar, kim ne yaptı, ayrıntılı yapay zekâ beyanı, ilk sayfada repo linki
 - [x] Sonuç figürleri `results/` klasöründe
 - [x] Notebook'un baştan sona hatasız çalıştığının son kontrolü (14 Aralık: 0 hata)
 - [ ] Classroom'a teslim (14. hafta dersinden önce) ve canlı demo
@@ -81,4 +81,4 @@ Bir önceki kişi "yükledim" demeden sıradaki kişi yüklemez (notebook dosyas
 
 ## Sıradaki adım
 
-Tüm bölümler yüklendi. Kalan: final raporu (`report/`) ve Classroom teslimi, ardından 14. hafta canlı demo.
+Tüm bölümler ve final raporu yüklendi. Kalan: Classroom teslimi (rapor PDF'i + repo linki) ve 14. hafta canlı demo.
