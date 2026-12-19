@@ -55,6 +55,7 @@ slides/                        Week 13 paper presentation (PDF + PPTX with speak
                                Week 14 code presentation and demo (PDF + PPTX)
 slides/rehberler_tr/           speaking guides for the team (Turkish): who presents what, quotes, Q&A prep
 report/                        final report (PDF)
+report/printed_copies/         one print-ready copy per member (personal cover page + final report)
 exercises/                     weekly course exercise scripts
 progress.md                    progress tracking (done / to do)
 requirements.txt
